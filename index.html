@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>root@portfolio ~ // Cybersecurity Portfolio</title>
+  <meta name="description" content="Portafolio de ciberseguridad, pentesting, análisis de malware y hacking ético." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Share+Tech+Mono&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>%F0%9F%92%80</text></svg>" />
+</head>
+<body>
+  <!-- Fondo matrix -->
+  <canvas id="matrix"></canvas>
+
+  <!-- Barra superior -->
+  <header class="topbar">
+    <div class="brand">
+      <span class="prompt">root@portfolio</span><span class="sep">:</span><span class="path">~</span><span class="cursor">#</span>
+    </div>
+    <nav class="nav">
+      <a href="#about" data-es="./sobre-mi" data-en="./about">./about</a>
+      <a href="#skills" data-es="./skills" data-en="./skills">./skills</a>
+      <a href="#projects" data-es="./proyectos" data-en="./projects">./projects</a>
+      <a href="#certs" data-es="./certs" data-en="./certs">./certs</a>
+      <a href="#contact" data-es="./contacto" data-en="./contact">./contact</a>
+    </nav>
+    <button id="lang-toggle" class="lang-toggle" aria-label="Toggle language">
+      <span class="lang-es">ES</span><span class="lang-sep">/</span><span class="lang-en">EN</span>
+    </button>
+  </header>
+
+  <main>
+    <!-- HERO / TERMINAL -->
+    <section class="hero" id="top">
+      <div class="terminal">
+        <div class="terminal-head">
+          <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+          <span class="terminal-title">bash — 80x24</span>
+        </div>
+        <div class="terminal-body" id="term-body">
+          <!-- Rellenado por JS con efecto de tipeo -->
+        </div>
+      </div>
+
+      <div class="hero-info">
+        <h1 class="glitch" data-text="ALIAS_HACKER">ALIAS_HACKER</h1>
+        <p class="role" data-es="// Pentester · Analista de Malware · Hacking Ético"
+                        data-en="// Pentester · Malware Analyst · Ethical Hacking">// Pentester · Malware Analyst · Ethical Hacking</p>
+        <div class="hero-cta">
+          <a class="btn" href="#projects" data-es="Ver proyectos" data-en="View projects">View projects</a>
+          <a class="btn ghost" href="#contact" data-es="Contacto" data-en="Contact">Contact</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SOBRE MÍ -->
+    <section class="block" id="about">
+      <h2 class="section-title"><span class="hash">#</span> <span data-es="whoami" data-en="whoami">whoami</span></h2>
+      <div class="card">
+        <p data-es="Profesional de ciberseguridad apasionado por el hacking ético, el pentesting y el análisis de malware. Me dedico a encontrar vulnerabilidades antes que los atacantes, documentar mis hallazgos y seguir aprendiendo de forma constante en CTFs y laboratorios."
+           data-en="Cybersecurity professional passionate about ethical hacking, penetration testing and malware analysis. I focus on finding vulnerabilities before attackers do, documenting my findings, and constantly learning through CTFs and labs.">
+          Cybersecurity professional passionate about ethical hacking, penetration testing and malware analysis. I focus on finding vulnerabilities before attackers do, documenting my findings, and constantly learning through CTFs and labs.
+        </p>
+        <ul class="facts">
+          <li><span class="key" data-es="Enfoque" data-en="Focus">Focus</span><span class="val" data-es="Red Team / Blue Team" data-en="Red Team / Blue Team">Red Team / Blue Team</span></li>
+          <li><span class="key" data-es="Ubicación" data-en="Location">Location</span><span class="val">—</span></li>
+          <li><span class="key" data-es="Estado" data-en="Status">Status</span><span class="val online" data-es="Disponible" data-en="Available">Available</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="block" id="skills">
+      <h2 class="section-title"><span class="hash">#</span> <span data-es="arsenal" data-en="arsenal">arsenal</span></h2>
+      <div class="skills-grid">
+        <div class="card skill-cat">
+          <h3>&gt; Offensive</h3>
+          <div class="tags">
+            <span class="tag">Nmap</span><span class="tag">Metasploit</span><span class="tag">Burp Suite</span>
+            <span class="tag">sqlmap</span><span class="tag">Hydra</span><span class="tag">John</span><span class="tag">Hashcat</span>
+            <span class="tag">Gobuster</span><span class="tag">BloodHound</span>
+          </div>
+        </div>
+        <div class="card skill-cat">
+          <h3>&gt; Malware / RE</h3>
+          <div class="tags">
+            <span class="tag">Ghidra</span><span class="tag">IDA</span><span class="tag">x64dbg</span>
+            <span class="tag">radare2</span><span class="tag">Wireshark</span><span class="tag">YARA</span><span class="tag">Cuckoo</span>
+          </div>
+        </div>
+        <div class="card skill-cat">
+          <h3>&gt; Dev / Scripting</h3>
+          <div class="tags">
+            <span class="tag">Python</span><span class="tag">Bash</span><span class="tag">C</span>
+            <span class="tag">PowerShell</span><span class="tag">Assembly</span><span class="tag">Go</span>
+          </div>
+        </div>
+        <div class="card skill-cat">
+          <h3>&gt; Blue Team</h3>
+          <div class="tags">
+            <span class="tag">Splunk</span><span class="tag">Suricata</span><span class="tag">ELK</span>
+            <span class="tag">Volatility</span><span class="tag">OSINT</span><span class="tag">Sysmon</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROYECTOS -->
+    <section class="block" id="projects">
+      <h2 class="section-title"><span class="hash">#</span> <span data-es="proyectos & writeups" data-en="projects & writeups">projects &amp; writeups</span></h2>
+      <div class="projects-grid">
+
+        <article class="card project">
+          <div class="project-head">
+            <span class="file" data-es="writeup_htb.md" data-en="writeup_htb.md">writeup_htb.md</span>
+            <span class="badge ctf">CTF</span>
+          </div>
+          <h3 data-es="Writeup: Máquina HackTheBox" data-en="Writeup: HackTheBox Machine">Writeup: HackTheBox Machine</h3>
+          <p data-es="Explotación paso a paso de una máquina: enumeración, foothold, escalada de privilegios y root."
+             data-en="Step-by-step box exploitation: enumeration, foothold, privilege escalation and root.">
+            Step-by-step box exploitation: enumeration, foothold, privilege escalation and root.
+          </p>
+          <div class="tags">
+            <span class="tag">Linux</span><span class="tag">PrivEsc</span><span class="tag">Enumeration</span>
+          </div>
+          <a class="project-link" href="#" data-es="leer →" data-en="read →">read →</a>
+        </article>
+
+        <article class="card project">
+          <div class="project-head">
+            <span class="file">malware_report.pdf</span>
+            <span class="badge mal">MALWARE</span>
+          </div>
+          <h3 data-es="Análisis de Malware" data-en="Malware Analysis">Malware Analysis</h3>
+          <p data-es="Análisis estático y dinámico de una muestra: desempaquetado, IOCs, reglas YARA y comportamiento en sandbox."
+             data-en="Static and dynamic analysis of a sample: unpacking, IOCs, YARA rules and sandbox behavior.">
+            Static and dynamic analysis of a sample: unpacking, IOCs, YARA rules and sandbox behavior.
+          </p>
+          <div class="tags">
+            <span class="tag">Ghidra</span><span class="tag">YARA</span><span class="tag">Reversing</span>
+          </div>
+          <a class="project-link" href="#" data-es="leer →" data-en="read →">read →</a>
+        </article>
+
+        <article class="card project">
+          <div class="project-head">
+            <span class="file">recon_tool.py</span>
+            <span class="badge tool">TOOL</span>
+          </div>
+          <h3 data-es="Herramienta propia" data-en="Custom Tool">Custom Tool</h3>
+          <p data-es="Script/herramienta desarrollada para automatizar reconocimiento, escaneo o explotación. Código en GitHub."
+             data-en="Script/tool built to automate recon, scanning or exploitation. Source on GitHub.">
+            Script/tool built to automate recon, scanning or exploitation. Source on GitHub.
+          </p>
+          <div class="tags">
+            <span class="tag">Python</span><span class="tag">Automation</span><span class="tag">Recon</span>
+          </div>
+          <a class="project-link" href="#" data-es="ver repo →" data-en="view repo →">view repo →</a>
+        </article>
+
+        <article class="card project">
+          <div class="project-head">
+            <span class="file">web_pentest.md</span>
+            <span class="badge web">WEB</span>
+          </div>
+          <h3 data-es="Pentest Web / OWASP" data-en="Web Pentest / OWASP">Web Pentest / OWASP</h3>
+          <p data-es="Evaluación de una aplicación web: SQLi, XSS, IDOR, autenticación rota y recomendaciones de mitigación."
+             data-en="Web app assessment: SQLi, XSS, IDOR, broken authentication and mitigation recommendations.">
+            Web app assessment: SQLi, XSS, IDOR, broken authentication and mitigation recommendations.
+          </p>
+          <div class="tags">
+            <span class="tag">Burp</span><span class="tag">OWASP</span><span class="tag">SQLi</span>
+          </div>
+          <a class="project-link" href="#" data-es="leer →" data-en="read →">read →</a>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- CERTIFICACIONES -->
+    <section class="block" id="certs">
+      <h2 class="section-title"><span class="hash">#</span> <span data-es="certificaciones" data-en="certifications">certifications</span></h2>
+      <div class="certs-grid">
+        <div class="card cert"><span class="cert-tag">OSCP</span><span data-es="En progreso" data-en="In progress">In progress</span></div>
+        <div class="card cert"><span class="cert-tag">eJPT</span><span data-es="Obtenida" data-en="Earned">Earned</span></div>
+        <div class="card cert"><span class="cert-tag">CEH</span><span data-es="Planeada" data-en="Planned">Planned</span></div>
+        <div class="card cert"><span class="cert-tag">Security+</span><span data-es="Planeada" data-en="Planned">Planned</span></div>
+      </div>
+      <p class="note" data-es="// Edita estas certificaciones con las tuyas reales en index.html"
+                      data-en="// Edit these with your real certifications in index.html">// Edit these with your real certifications in index.html</p>
+    </section>
+
+    <!-- BLOG + CONTACTO -->
+    <section class="block" id="contact">
+      <h2 class="section-title"><span class="hash">#</span> <span data-es="contacto" data-en="contact">contact</span></h2>
+      <div class="card contact-card">
+        <p data-es="¿Quieres colaborar, contratarme o hablar de seguridad? Escríbeme."
+           data-en="Want to collaborate, hire me or talk security? Reach out.">
+          Want to collaborate, hire me or talk security? Reach out.
+        </p>
+        <div class="socials">
+          <a href="mailto:tu-email@ejemplo.com" class="social">$ mail <span>tu-email@ejemplo.com</span></a>
+          <a href="https://github.com/TU_USUARIO" class="social" target="_blank" rel="noopener">$ github <span>/TU_USUARIO</span></a>
+          <a href="https://linkedin.com/in/TU_PERFIL" class="social" target="_blank" rel="noopener">$ linkedin <span>/TU_PERFIL</span></a>
+          <a href="https://x.com/TU_USUARIO" class="social" target="_blank" rel="noopener">$ x <span>/TU_USUARIO</span></a>
+          <a href="#" class="social" target="_blank" rel="noopener">$ blog <span data-es="// tu blog aquí" data-en="// your blog here">// your blog here</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>&copy; <span id="year"></span> ALIAS_HACKER</span>
+    <span class="footer-note" data-es="Construido con 💀 — alojado en GitHub Pages" data-en="Built with 💀 — hosted on GitHub Pages">Built with 💀 — hosted on GitHub Pages</span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
