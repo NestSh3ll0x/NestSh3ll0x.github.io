@@ -36,7 +36,7 @@ document.getElementById('year').textContent = new Date().getFullYear();
 
   const lines = [
     { t: 'cmd',  text: 'whoami' },
-    { t: 'out',  text: 'alias_hacker // cybersecurity researcher' },
+    { t: 'out',  text: 'nestsh3ll0x // cybersecurity researcher' },
     { t: 'cmd',  text: 'cat skills.txt' },
     { t: 'out',  text: 'pentesting · malware analysis · reversing · OSINT' },
     { t: 'cmd',  text: 'sudo ./init_portfolio.sh' },
